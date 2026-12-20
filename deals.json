@@ -13,6 +13,150 @@
  ],
  "items": [
   {
+   "id": "d572",
+   "title": "智谱 ZCode 周末包：1 亿 GLM-5.4 Token，第二轮今日 00:00 开领（未核实官方活动页）",
+   "category": "AI相关",
+   "summary": "本周末 WEEKEND BUILD 为 1 亿 GLM-5.4 Token，分两轮发放：第一轮 12-18 21:00、第二轮 12-20 00:00 开领，额度 12-18 23:00 起可用、至 12-21 09:00 清零。仅限 ZCode 客户端内使用、不能导出为 API Key；免费账号可领（社区实测），每账号每设备两轮合计限领一次。2026-12-20 晨扫时第二轮已开领约 9 小时，上一轮第二轮约十几分钟领完，本轮大概率已无名额，打开客户端看不到领取卡片即已领完。官方活动原文未直读（官网无活动页），以客户端内公告为准。网站不可用（客户端内额度接不了网站 API）。",
+   "how": "更新 ZCode 到最新版，客户端内弹窗领取，切 Start Plan 通道选 GLM-5.4；第一轮已领的不要再蹲第二轮",
+   "expires": "第二轮 2026-12-20 00:00 开领、领完即止；额度至 2026-12-21 09:00 清零",
+   "expires_date": "2026-12-21",
+   "source_name": "智谱 ZCode 官网（活动原文未直读，聚合与社区实测口径）",
+   "source_url": "https://zcode.z.ai/cn",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "未核实官方活动页；名额极少、开领后十几分钟售罄；仅客户端内使用；选错通道或模型会扣套餐额度",
+   "value_score": 4,
+   "status": "有效"
+  },
+  {
+   "id": "d573",
+   "title": "OpenRouter 新免费模型 INTELLECT-4：1M 上下文智能体模型免费调用（12-19 上架）",
+   "category": "AI相关",
+   "summary": "Prime Intellect 的 INTELLECT-4（284B 总参/13B 激活，DeepSeek-V4-Flash-Base 后训练，长程智能体模型）2026-12-19 在 OpenRouter 上架免费版 prime-intellect/intellect-4:free：输入输出均 Free，1,048,576 上下文、最大输出 131,072，支持工具调用与结构化输出。OpenRouter 免费档限速 20 次/分、50 次/天（累计充值满 $10 后 1000 次/天，用户不充值按 50 次/天算）。官方未写截止日，随时可能下线。网站可用：可作试玩/拟稿长程粗活备胎（1M 上下文）；免费端点可能记录交互轨迹，只烧非敏感粗活，不接网站用户稿件。",
+   "how": "用已有 OpenRouter 账号的 API Key 调 prime-intellect/intellect-4:free（OpenAI 兼容改模型名即可）",
+   "expires": "官方未写截止日（12-19 上架，随时可能下线）",
+   "expires_date": "",
+   "source_name": "OpenRouter 官方模型页",
+   "source_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "免费端点可能收集交互轨迹用于训练下一代，隐私内容与未发表稿件勿走免费档；免费档限速 50 次/天",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d574",
+   "title": "Éist 免费 TTS API：每天最高 10 小时音频、含中文、可商用（声源新候选）",
+   "category": "AI相关",
+   "summary": "Éist Speech API（模型 eist-1，OpenAI 兼容）2026-12-13 官方发布：完全免费、无付费计划，邮箱注册免绑卡；每账号每天最高 10 小时生成音频（首 1 小时常驻、其余按服务余量逐时释放，UTC 日），48 个音色 7 种语言含中文，mp3/opus/wav/pcm 24kHz，单请求上限 4096 字符，2 并发、20 次/分，支持按句流式；无语速控制、无词级时间戳。官方明示可商用：公开产品须在显眼处标注「AI voice by Éist (eist.app)」一次，音频文件带来源标签不得去除。中文音色数量与听感未实测、情绪控制未提及，按平读 TTS 预期。网站可用：可进配音备胎链尾作零成本兜底（署名行需在网站配音说明中体现）；建议先小样实测中文女声一条再决定接线位置，晨扫不代注册。",
+   "how": "在 eist.app 用邮箱注册领 Key，POST https://speech.eist.app/v1/audio/speech（OpenAI SDK 改 base_url）",
+   "expires": "无截止日；官方称关停将提前 30 天通知（best effort）",
+   "expires_date": "",
+   "source_name": "Éist 官方博客",
+   "source_url": "https://eist.app/blog/free-text-to-speech-api",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "小团队自有 GPU、best effort 服务，存续不保证；中文听感未实测；公开使用须加署名行、不得去除音频来源标签",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d575",
+   "title": "蚂蚁数科 DTMaaS Token Plan for Agent：冬促免费包已领 5000 Credits（用户今早已接入）",
+   "category": "AI相关",
+   "summary": "蚂蚁数科 DTMaaS 大模型服务平台 Token Plan for Agent：支付宝冬促新客免费体验包 2000 Credits（开通后 1 个月有效）＋免费版 1000 Credits＋邀请奖励 2000 Credits。用户已于 2026-12-20 上午支付宝扫码登录领齐：可用总余额 5000/5000（邀请奖励 2000 至 2027-01-19、冬促包 2000 有效期 2026-12-20 至 2027-01-21、免费版 1000 至 2027-01-21），未绑卡、未充值、未开通按量付费；Token Plan for Agent 类型 Key xiaoluan-main 已建并存保险柜，OpenAI 兼容 base https://maas-api.antdigital.com/v1，连接器 custom.dtmaas 已建成实测。可用模型含 DeepSeek-V4.1-Flash-1017、GLM-5.3-Flash、Qwen3.8-Flash、Kimi、MiniMax 及生图/视频/语音模型，按倍率扣 Credits（基准 qwen3.7-plus=1x）。网站可用：文本/图像/视频/语音多类 API，可供校对/拟稿/生图补充池，额度不大适合当补充池。",
+   "how": "已领：支付宝冬促页领取后在 DTMaaS 控制台建 Token Plan for Agent 类型 Key；未领者走支付宝冬促领取（每人限 1 份，资格以页面核验为准）",
+   "expires": "冬促包与免费版至 2027-01-21，邀请奖励至 2027-01-19；领取截止以支付宝冬促页为准",
+   "expires_date": "2027-01-21",
+   "source_name": "蚂蚁数科 DTMaaS 官方页＋控制台实测",
+   "source_url": "https://maas.antdigital.com/h5/token-plan-for-agent",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "Credits 到期作废不结转；按倍率扣费、高倍率模型烧得快，调用前看倍率；勿开通按量付费",
+   "value_score": 3,
+   "status": "待领"
+  },
+  {
+   "id": "d576",
+   "title": "Inferway 免费 API：Qwen4 35B 无审查模型每天 200 万 Token（邮箱注册不绑卡）",
+   "category": "AI相关",
+   "summary": "Inferway（美国怀俄明州 GWMM LLC 运营的模型 API 网关）免费档：Qwen4 35B-A3B Uncensored（qwen/qwen4-35b-a3b-uncensored，1M 上下文）每天 200 万 token-equivalents＋Qwen3.8 27B Uncensored 每天 60 万，UTC 00:00 重置、同账号多 Key 共享，无单独速率/并发上限；未注册 Playground 匿名每 IP 24 小时 50 万。邮箱注册、无需信用卡、无需邀请，OpenAI 兼容 https://api.inferway.ai/v1。两款免费模型均为去拒答的无审查版。网站可用评估：拟稿/角色扮演类粗活可试；校对终审与网站生产慎用（无审查模型风格与合规风险，零保留为厂商单方承诺）。",
+   "how": "在 inferway.ai 邮箱注册，控制台取 Default Key，调 qwen/qwen4-35b-a3b-uncensored",
+   "expires": "未公布截止日，免费档随时可改",
+   "expires_date": "",
+   "source_name": "Inferway 官方文档",
+   "source_url": "https://inferway.ai/docs/tools/pi?model=qwen%2Fqwen4-35b-a3b-uncensored",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "无审查模型输出边界自担；零数据保留为厂商单方承诺、无法审计，按「输入可能被收集」对待，隐私与未发表稿件勿喂；新站免费档随时可改",
+   "value_score": 3,
+   "status": "有效"
+  },
+  {
+   "id": "d577",
+   "title": "Geekflare API 免费档：每月 500 credits 免绑卡（搜索/抓取/截图 16 个 API 共用）",
+   "category": "AI相关",
+   "summary": "Geekflare API 免费档：每账号每月 500 credits、免绑卡、每月重置，16 个 API 共用同一额度池与一把 Key（网页抓取静态页 0.25 credit/页、JS 页 1 credit/页，搜索 2 credits/次约合每月 250 次搜索，截图/PDF 5 credits，失败请求不扣费）。付费档 $19/月起，用户只用免费档即可。网站可用：可作网站外链抓取/搜索的零成本备选通道（量小，只适合轻量调用）。",
+   "how": "在 geekflare.com 注册免费账号领 API Key，REST 调用",
+   "expires": "长期免费档（每月重置，政策可变）",
+   "expires_date": "",
+   "source_name": "Geekflare 官方定价页",
+   "source_url": "https://geekflare.com/pricing/",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "免费档每月仅 500 credits、1 请求/秒，量小；抓取类 API 须遵守目标站规则",
+   "value_score": 2,
+   "status": "有效"
+  },
+  {
+   "id": "d578",
+   "title": "Runcomputer DeepSeek V4.1 Flash 1214「Free」：官方价 $0.0027/百万近乎免费（容量不稳）",
+   "category": "AI相关",
+   "summary": "聚合站 Runcomputer（runcomputer.id）的 deepseek-v4.1-flash-1214-free：官方模型页标价输入/输出各 $0.0027/百万 Token、缓存读 $0.0008（并非 $0，社区「$0」说法与官方页不符，以官方页为准），1M 上下文，OpenAI 兼容 https://api.runcomputer.id/v1；社区称免费档 5 小时 1000 万/每周 2000 万 Token、邮箱或 Google 注册免绑卡（充值走加密/QRIS，用户不充值）。12-17 社区报告免费模型曾因容量过载临时禁用，稳定性未核实。网站可用评估：价格近乎免费可作粗活备胎，但聚合站运营与数据留存风险未明，不接网站用户稿件。",
+   "how": "在 runcomputer.id 注册领 Key，调 deepseek-v4.1-flash-1214-free；调用前先看模型页是否仍在架",
+   "expires": "未公布截止日（容量过载时会临时禁用）",
+   "expires_date": "",
+   "source_name": "Runcomputer 官方模型页",
+   "source_url": "https://runcomputer.id/models/deepseek-v4.1-flash-1214-free",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "聚合站运营方与数据留存未明，勿传敏感内容；免费模型曾临时禁用、可用性不稳；官方价非 $0、余额不足时调用失败",
+   "value_score": 2,
+   "status": "有效"
+  },
+  {
+   "id": "d579",
+   "title": "TapTap《黎明前20分钟》双12礼包码：红魂×8888＋广告券×3（未核实）",
+   "category": "游戏限免",
+   "summary": "TapTap 帖称双12礼包码 20mtd1212：红魂×8888、广告券×3，兑换期 2026-12-12 至 2027-01-31，游戏内主界面-兑换码输入。单游戏礼包、价值低，未回游戏官方页逐项核实，标未核实；以游戏内实际兑换结果为准。",
+   "how": "游戏内主界面点兑换码输入 20mtd1212（安卓/iOS 均可试）",
+   "expires": "兑换期至 2027-01-31（帖内口径，未核实）",
+   "expires_date": "2027-01-31",
+   "source_name": "TapTap 玩家帖（未核实官方页）",
+   "source_url": "https://www.taptap.cn/moment/880391759937408508",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "未核实：礼包码可能提前失效或限渠道服，以游戏内显示为准",
+   "value_score": 1,
+   "status": "有效"
+  },
+  {
+   "id": "d580",
+   "title": "TapTap《冒险小分队》口令礼包：制造券×2＋金币×50000＋钻石×500（未核实）",
+   "category": "游戏限免",
+   "summary": "TapTap 帖称口令「双十二冬日惊喜礼」：核心制造券×2、金币×50000、钻石×500，领取期 2026-12-11 至 12-31，游戏内头像-兑换码输入。单游戏礼包、价值低，未回游戏官方页核实，标未核实；以游戏内实际兑换结果为准。",
+   "how": "游戏内点头像-兑换码输入「双十二冬日惊喜礼」（安卓/iOS 均可试）",
+   "expires": "领取期至 2026-12-31（帖内口径，未核实）",
+   "expires_date": "2026-12-31",
+   "source_name": "TapTap 玩家帖（未核实官方页）",
+   "source_url": "https://www.taptap.cn/moment/880491461341088464",
+   "found_date": "2026-12-20",
+   "last_verified": "2026-12-20",
+   "risk": "未核实：口令可能提前失效或限渠道服，以游戏内显示为准",
+   "value_score": 1,
+   "status": "有效"
+  },
+  {
    "category": "域名",
    "expires": "优惠码 FREEDEC2026 已于 2026-12-17 过期（2026-12-18 登录实测）；子域名到期日待注册后以页面显示为准",
    "expires_date": "",
@@ -3636,12 +3780,12 @@
    "found_date": "2026-11-28",
    "how": "tinyfish.ai 注册领 API Key，REST/MCP/CLI 均可接。",
    "id": "d244",
-   "last_verified": "2026-11-29",
+   "last_verified": "2026-12-20",
    "risk": "服务条款允许用客户数据训练模型，敏感内容勿传",
    "source_name": "TinyFish 官方定价页",
    "source_url": "https://www.tinyfish.ai/pricing",
    "status": "有效",
-   "summary": "给 AI Agent 用的联网搜索与网页抓取 API：TinySearch 每天最多 1.2 万次、TinyFetch 每天最多 1000 个 URL，全免费，零钱包余额也能用，免绑卡；新账号另送 $8 钱包金。做 Agent、爬资料、给助手联网都用得上。",
+   "summary": "给 AI Agent 用的联网搜索与网页抓取 API：TinySearch 每天最多 1.2 万次、TinyFetch 每天最多 1000 个 URL，全免费，零钱包余额也能用，免绑卡；新账号另送 $8 钱包金。做 Agent、爬资料、给助手联网都用得上。（2026-12-20 更新：Search/Fetch 免费额度重置改为均每天 00:00 UTC）",
    "title": "TinyFish Search / Fetch：每天免费 1.2 万次搜索 + 1000 次抓取",
    "value_score": 3
   },
@@ -7553,7 +7697,7 @@
    "found_date": "2026-12-15",
    "how": "更新 TRAE 到最新版（或网页端），登录中国版会员账号，在 Agent 模式切到「Agent Team」；测评投稿到社区「技巧分享」板块打「Agent Team测评」标签，12月27日前发帖。",
    "id": "d490",
-   "last_verified": "2026-12-15",
+   "last_verified": "2026-12-20",
    "risk": "限中国版付费会员（Free 档不能参加，入门 Lite 首月 39 元起）；功能逐步放量，更新后没入口要等；云端运行、代码仓库目前只能连 GitHub；多智能体计费积分消耗明显高于单智能体，限免期外慎用",
    "source_name": "TRAE 官方中文社区活动帖",
    "source_url": "https://forum.trae.cn/t/topic/612674",
@@ -7777,7 +7921,7 @@
    "found_date": "2026-12-17",
    "how": "登录 Qoder 国际版个人付费账号，客户端更新至最新版，在模型档位选择器选「极致/Ultimate」自动生效，无需报名；Qoder/IDE/JetBrains 插件/CLI 同账号共享一份每日额度。",
    "id": "d508",
-   "last_verified": "2026-12-17",
+   "last_verified": "2026-12-20",
    "risk": "须有 Qoder 国际版个人付费订阅，为活动新开订阅须记得取消自动续费；部分功能调用的特定模型不计入免费额度；官方禁止转接转售共享访问",
    "source_name": "Qoder 官方文档",
    "source_url": "https://docs.qoder.com/zh/events/ultimatefreedec",
@@ -8065,7 +8209,7 @@
    "found_date": "2026-12-18",
    "how": "订阅 Pika Starter 及以上 → 网页端生图入口选 Kling Image 4.0 → 12 月 20 日前生成不扣 credits。",
    "id": "d528",
-   "last_verified": "2026-12-18",
+   "last_verified": "2026-12-20",
    "risk": "须付费订阅（海外支付）、订阅自动续费、付款不可退款；只剩 2 天",
    "source_name": "Pika 官方定价页",
    "source_url": "https://pika.art/pricing",
@@ -8193,7 +8337,7 @@
    "found_date": "2026-12-18",
    "how": "装 Epic Games Store App → 登录 → 免费游戏区领取安装（安卓）。",
    "id": "d536",
-   "last_verified": "2026-12-19",
+   "last_verified": "2026-12-20",
    "risk": "iOS 国区领不了（Epic iOS 仅欧盟/日本）；截止时刻官方页未直读核实，以 App 显示为准",
    "source_name": "gg.deals（多源交叉核实）",
    "source_url": "https://gg.deals/freebie/epics-latest-mobile-freebie-is-a-dark-fairy-tale-set-in-a-spooky-hospital/",
@@ -8280,13 +8424,13 @@
    "last_verified": "2026-12-19",
    "risk": "免费期后转付费路由，选模型时认准免费版、别选到付费版；需海外账号，大陆可达性未核实；仅 Kilo 客户端内可用、不能导出 API 给网站用",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d544",
    "title": "PixVerse × AWS Activate：入选创业团队领 3,000 免费视频 API credits",
    "category": "AI相关",
-   "summary": "PixVerse 12 月 18 日官方博客宣布：AWS Activate 计划内的创业团队可经 AWS Marketplace 申请 PixVerse 权益，起步得 3,000 免费 API credits 试用 AI 视频生成（可调 12 月 15 日发布的 V7，原生音频、0.1 秒级时序控制），后续另有 API 服务 9 折、新模型抢先接入与专属技术支持。不是注册自动到账，须为 AWS Activate 入选团队并申请审核。网站可用：视频生成 API 理论上可给小乱剧本网站的场景图/宣传视频供能，但须先过 AWS Activate 创业团队审核、且 3,000 credits 档位与有效期官方未写明，属待申请项。",
+   "summary": "PixVerse 12 月 18 日官方博客宣布：AWS Activate 计划内的创业团队可经 AWS Marketplace 申请 PixVerse 权益，起步得 3,000 免费 API credits 试用 AI 视频生成（可调 12 月 15 日发布的 V7，原生音频、0.1 秒级时序控制），后续另有 API 服务 9 折、新模型抢先接入与专属技术支持。不是注册自动到账，须为 AWS Activate 入选团队并申请审核。网站可用：视频生成 API 理论上可给小乱剧本网站的场景图/宣传视频供能，但须先过 AWS Activate 创业团队审核、且 3,000 credits 档位与有效期官方未写明，属待申请项。（2026-12-19 已查资格：AWS Activate Founders 自筹档咱大概率够格（真站+域名邮箱+自筹），用户改主意决定申请 AWS Activate Founders）",
    "how": "先确认已入选 AWS Activate，再到 AWS Marketplace 的 PixVerse 页面申请权益（需海外账号与创业团队资格）",
    "expires": "官方未公布申请截止",
    "expires_date": "",
@@ -8296,7 +8440,8 @@
    "last_verified": "2026-12-19",
    "risk": "仅限创业团队申请审核，中国大陆团队资格以审核为准；credits 有效期与档位未公布；需海外账号（AWS Activate / Marketplace）",
    "value_score": 3,
-   "status": "有效"
+   "status": "申请中",
+   "note": "2026-12-19 AWS账号xiaoluan(281406942786)注册完成付费计划激活，绑卡Mastercard尾1022默认，Basic支持计划。Builder ID创建被ERR-837三轮阻断（手动与无痕均失败），用户拍板2026-12-20上午重试（cron aws-builder-id-retry-2026-12-20，跟踪goal_6e09a1016bfa）。Activate档案行业用户定Media & Entertainment；Founders申请填好后逐项确认再提交，过审后Marketplace申请PixVerse 3000 credits。根用户MFA须约2027-01-02前补注册。"
   },
   {
    "id": "d545",
@@ -8312,7 +8457,7 @@
    "last_verified": "2026-12-19",
    "risk": "需海外账号，大陆可达性未核实；要上传自有数据训练，敏感数据先看其数据政策（官网称删号后 90 天内删数据）",
    "value_score": 2,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d548",
@@ -8328,7 +8473,7 @@
    "last_verified": "2026-12-19",
    "risk": "国补同品类全年限一次、资格先到先得、按实付算不是标价；红包口令每日变动，以 App 实际显示为准",
    "value_score": 4,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d550",
@@ -8344,7 +8489,7 @@
    "last_verified": "2026-12-19",
    "risk": "部分需海外 Apple ID；内购限免领错入口会扣费，务必确认显示 0 元再确认购买",
    "value_score": 2,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d551",
@@ -8360,7 +8505,7 @@
    "last_verified": "2026-12-19",
    "risk": "部分授权激活次数有限、先到先得；个别包内未见授权码（Wise Care 365、WinOptimizer 28 需在软件内激活、未确认）；仅个人非商用",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d552",
@@ -8376,7 +8521,7 @@
    "last_verified": "2026-12-19",
    "risk": "VideoProc 赠送版锁 7.8 版、无免费更新、最新 AI 模型不可用；限量款先到先得；需留邮箱收码",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d554",
@@ -8392,7 +8537,8 @@
    "last_verified": "2026-12-19",
    "risk": "多为连续包年首期价，到账后须立刻关自动续费；手机端与电视端（SVIP/白金）别买错档",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过",
+   "note": " 2026-12-19 用户跳过，未核价。"
   },
   {
    "id": "d555",
@@ -8408,7 +8554,8 @@
    "last_verified": "2026-12-19",
    "risk": "免费机场通病：可能记录访问、随时跑路/收紧风控、速度不稳、晚高峰波动；敏感账号（主号、银行、重要平台登录）绝勿用免费机场；部分需邮箱注册、教育邮箱门槛；付费续费价 ¥7-29.99/月起",
    "value_score": 2,
-   "status": "有效"
+   "status": "已跳过",
+   "note": " 2026-12-19 用户跳过，未核实。"
   },
   {
    "id": "d556",
@@ -8424,23 +8571,24 @@
    "last_verified": "2026-12-19",
    "risk": "按响应结束时刻判定忙闲，长任务跨界按结束时计；免费额度用完默认转按量付费，须开「用完即停」",
    "value_score": 3,
-   "status": "有效"
+   "status": "已核查",
+   "note": "（2026-12-19 两账号防超支开关核查完成：主号与家人号全部模型免费额度用完即停已开启，含两号各补开 1214 与 7 个非重点模型。）"
   },
   {
    "id": "d557",
    "title": "复旦 MOSS-Live 1.1 实时语音 API 限时免费至 12-20（只剩明天）",
    "category": "AI相关",
-   "summary": "模思智能 MOSS-Live 1.1（全双工实时语音/视频交互，边听边说、单连接上限 60 分钟）12-14 发布，免费期至 12-20：免费期内费用 0 元、不预扣积分；12-20 后定价未公布，官方计划推月度 Token Plan（未出价）。另有 Demo 征集至 2027-01-01、报名得 2000 点 API 积分。官方文档已核实免费期与模型 ID。网站可用：真人测本实时语音的候选通道，可趁免费窗口今天小样实测；长期供能等 Token Plan 出价再定。只剩 12-20 最后一天，想试今天试。",
+   "summary": "模思智能 MOSS-Live 1.1（全双工实时语音/视频交互，边听边说、单连接上限 60 分钟）12-14 发布，免费期至 12-20：免费期内费用 0 元、不预扣积分；12-20 后定价未公布，官方计划推月度 Token Plan（未出价）。另有 Demo 征集至 2027-01-01、报名得 2000 点 API 积分。官方文档已核实免费期与模型 ID。网站可用：真人测本实时语音的候选通道，可趁免费窗口今天小样实测；长期供能等 Token Plan 出价再定。只剩 12-20 最后一天，想试今天试。 【2026-12-19 小样实测】用现有 MOSS Key 连 moss-live-1.1 成功：中文转写一字不差，说完到首音 0.76 秒，回复完整 6.2 秒；免费期内费用 0。接法：media.configure 设 playback=server 免播放确认。并发曾回 429（间隔约 1 分钟可重连）。长期价等 12-22 核查。（2026-12-20 复核：官方模型页今日仍标限时免费0元、二手称延至12-21 15:00，截止时刻未核实，今天按最后一天抓紧实测）",
    "how": "注册 MOSS API 平台取 API Key，WebSocket/WebRTC 接入 moss-live-1.1 试用",
-   "expires": "2026-12-20（免费期截止）",
+   "expires": "2026-12-20（官方仍标限时免费；二手称延至12-21 15:00，截止时刻未核实）",
    "expires_date": "2026-12-20",
    "source_name": "MOSS 官方文档",
    "source_url": "https://platform.moss.cn/en/docs/reference/moss-live",
    "found_date": "2026-12-19",
-   "last_verified": "2026-12-19",
+   "last_verified": "2026-12-20",
    "risk": "免费窗口明天结束；长期价格不明，不能按免费做长期规划；12-22 需复核 Token Plan 新价",
    "value_score": 3,
-   "status": "有效"
+   "status": "已实测"
   },
   {
    "id": "d558",
@@ -8456,13 +8604,13 @@
    "last_verified": "2026-12-19",
    "risk": "部署重（官方基准用 B200/H200），中文效果未在官方评测单列；许可证有营收天花板与托管限制，网站对外提供服务可能踩线",
    "value_score": 2,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d559",
    "title": "阶跃 StepAudio 3 转正：preview 接口 12-31 下线，用着的记得换",
    "category": "AI相关",
-   "summary": "阶跃星辰 StepAudio 3 系列正式版 12-18 上线：TTS 新增音色、中英文更自然，模型 ID stepaudio-3-tts 不变、现有调用无需改；四个 preview ID（realtime/chat/gen/music 的 -preview 版）2026-12-31（UTC+8）停用，须提前切换。无新免费：StepAudio 3 限时免费已于 11-23 结束、转正式计价（Gen 约 $14/百万字符）。官方文档已核实。网站可用：配音质量候选，但按量付费、网站用量不可控，只适合个人小样。",
+   "summary": "阶跃星辰 StepAudio 3 系列正式版 12-18 上线：TTS 新增音色、中英文更自然，模型 ID stepaudio-3-tts 不变、现有调用无需改；四个 preview ID（realtime/chat/gen/music 的 -preview 版）2026-12-31（UTC+8）停用，须提前切换。无新免费：StepAudio 3 限时免费已于 11-23 结束、转正式计价（Gen 约 $14/百万字符）。官方文档已核实。网站可用：配音质量候选，但按量付费、网站用量不可控，只适合个人小样。（2026-12-19 已处理：咱 stepfun 连接器默认模型 stepaudio-3-chat-preview 已改正式版 stepaudio-3-chat；网站未用阶跃 preview ID；StepAudio 正式版按量付费不接网站）",
    "how": "StepFun 开放平台账号正常调用正式版 ID；若脚本用了 -preview ID，12-31 前改成正式版",
    "expires": "2026-12-31（preview ID 停用日）",
    "expires_date": "2026-12-31",
@@ -8472,13 +8620,13 @@
    "last_verified": "2026-12-19",
    "risk": "preview ID 年底下线，用着的脚本会直接报错；TTS 按量付费，网站慎接",
    "value_score": 2,
-   "status": "有效"
+   "status": "已处理"
   },
   {
    "id": "d560",
    "title": "云知声 U Plan Free 档：每周 2500 积分，TTS 每周 4 万字免费",
    "category": "AI相关",
-   "summary": "云知声 U Plan 免费档（官方文档已核实）：每周 2500 积分 + 5 小时窗口 500 积分（7 天刷新、未用不结转）；专项赠额含 U2-ASR 语音转写 8 小时、U2-TTS 语音合成 4 万字、U2-OCR 文档识别 737.5 万 Token 等；官方估算 U2-Flash 文本模型在 90% 缓存命中下约 6068 万 Token/周。当前忙时加倍限时免除、全时段按基础标准抵扣。网站可用：重点候选——配音（TTS 4 万字/周）+ 校对（U2-Flash）+ 转写（ASR 8 小时/周）三用，建议小样实测中文音色后决定是否进配音备胎链。",
+   "summary": "云知声 U Plan 免费档（官方文档已核实）：每周 2500 积分 + 5 小时窗口 500 积分（7 天刷新、未用不结转）；专项赠额含 U2-ASR 语音转写 8 小时、U2-TTS 语音合成 4 万字、U2-OCR 文档识别 737.5 万 Token 等；官方估算 U2-Flash 文本模型在 90% 缓存命中下约 6068 万 Token/周。当前忙时加倍限时免除、全时段按基础标准抵扣。网站可用：重点候选——配音（TTS 4 万字/周）+ 校对（U2-Flash）+ 转写（ASR 8 小时/周）三用，建议小样实测中文音色后决定是否进配音备胎链。（2026-12-19 小样实测通：既有账号钥匙直连同步 WS 接口 wss://maas-api.unisound.com/v1/ws/tts?model=u2-tts，三音色 cn_female_xiaodi_warm/cn_male_chenyu/cn_female_shasha 均合成成功，首音 2.3–3.3 秒、整句约 4 秒；系统音色共 12 个，chenyu 支持 6 种情绪与粤语/四川话；样本在 yangmao/unisound-tts-test/，听感待用户判定是否进配音备胎链）",
    "how": "手机号注册云知声 MaaS 并实名，在 U Plan 页手动点「立即领取」Free 档；用套餐专属 Key 调用（与按量 Key 不通用）",
    "expires": "官方未标截止日，长期档口径，以平台公告为准",
    "expires_date": "",
@@ -8488,7 +8636,8 @@
    "last_verified": "2026-12-19",
    "risk": "积分按系数抵扣（U2-Flash 输入 1/缓存 0.2/输出 2），实际可用量看缓存命中；忙时免加倍是限时政策，可能恢复；一账号同时只能持一个套餐",
    "value_score": 4,
-   "status": "有效"
+   "status": "已接入已开通",
+   "note": "（2026-12-19 已接入网站初级备胎链并部署 v=b734579852：9 个中文音色加试听、周额度 4 万字看守、MiMo 主到云知声备到 Fish；待用户后台粘 tp- 钥匙后真实合成冒烟。）（2026-12-19 15:43 tp- 钥匙已粘入后台，真实合成冒烟通过：小迪音色出音频 51776 字节，样本 yangmao/unisound-tts-test/site-smoke.mp3。初级备胎链 MiMo 主到云知声备到 Fish 正式生效。）"
   },
   {
    "id": "d561",
@@ -8504,7 +8653,8 @@
    "last_verified": "2026-12-19",
    "risk": "免费档条款含 Training Permitted Models 例外：免费账号在标注模型上的输入输出可被用于训练，敏感内容勿发；聚合网关转手多家上游；免费模型集变动快",
    "value_score": 3,
-   "status": "有效"
+   "status": "已接入已开通",
+   "note": "2026-12-19 注册完成（Google xiaoluan1022），Key xiaoluan-main 已建存保险柜，连接器 custom.requesty 建成实测通：models 接口通，4个免费模型（nvidia/nemotron-3.5-lightning-30b-a3b、nvidia/nemotron-3-ultra-550b-a55b、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning、google/gemma-4-31b-it）均回复且cost为0。免费档每天200次免绑卡，输入输出可能被训练，只烧非敏感粗活。建Key教训：Chrome页面翻译会让创建弹窗崩溃致明文丢失，建Key前关站点翻译。"
   },
   {
    "id": "d562",
@@ -8520,7 +8670,8 @@
    "last_verified": "2026-12-19",
    "risk": "官方规则页未直读，魔粒数字未核实；动态单并发限流，不适合高并发后端；不登录不累加",
    "value_score": 3,
-   "status": "有效"
+   "status": "已核实",
+   "note": "2026-12-19 官网核实：每日登录自动+200短期魔粒（24小时过期不用清零），绑定阿里云再+50/日；长期魔粒90天有效。当前余额350（今日短期250+长期100）。调用扣费：轻量0.5/主流1/旗舰2魔粒每次，DeepSeek-V4.1-Flash-1214为2/次、Qwen4-35B-A3B为1/次；每日250约够125次旗舰调用。并发动态限速、官方明示勿用于高并发SLA线上任务，网站只作备胎不当主力。自动签到已覆盖每日登录发放。"
   },
   {
    "id": "d563",
@@ -8536,7 +8687,8 @@
    "last_verified": "2026-12-19",
    "risk": "关停后额度清零、数据丢失；严禁建生产依赖；注册开放状态未核实",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过",
+   "note": " 2026-12-19 用户跳过（平台12-28关停，9天烧不完）。"
   },
   {
    "id": "d564",
@@ -8552,13 +8704,13 @@
    "last_verified": "2026-12-19",
    "risk": "隐身预览模型，厂商可能保留提示词与输出并用于训练，ZDR 会话不可用；预览可随时结束；需绑卡订阅，记得关自动续费",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过"
   },
   {
    "id": "d565",
    "title": "Arena：GPT-6.3 Astra Direct Mode 限时 72 小时免费直测（至 12-22）",
    "category": "AI相关",
-   "summary": "Arena 平台 Direct Mode 限时开放 GPT-6.3 Astra (Medium) 免费直测：北京时间 2026-12-19 02:00 至 12-22 02:00，免订阅、免费账号可直接点名调用；单账号消息上限官方未公布。部分核实：Arena 官网确认 GPT-6.3 Astra 在架且免费开始，72 小时窗口细节源自 Arena 官方 X 公告（经模真真 12-19 转述）。网站可用：网页直测不能接 API 给网站供能，但可趁窗口人工测 Astra 6.3 的校对/试玩效果，为渠道恢复时选型做参考。",
+   "summary": "Arena 平台 Direct Mode 限时开放 GPT-6.3 Astra (Medium) 免费直测：北京时间 2026-12-19 02:00 至 12-22 02:00，免订阅、免费账号可直接点名调用；单账号消息上限官方未公布。部分核实：Arena 官网确认 GPT-6.3 Astra 在架且免费开始，72 小时窗口细节源自 Arena 官方 X 公告（经模真真 12-19 转述）。网站可用：网页直测不能接 API 给网站供能，但可趁窗口人工测 Astra 6.3 的校对/试玩效果，为渠道恢复时选型做参考。（2026-12-19 已实测全套：账号 1247789@qq.com 注册激活，gpt-6.3-astra-medium 可选，FAQ 明示每日 prompt 不限量可能限速；陷阱题 8 道全测 13/16（Q2 人称残留 0 分与现役四家同盲区、Q7 假出处 1 分、其余 2 分），与现役主力同分，记录见 sycophancy-test/results-gpt6.3-astra-arena-2026-12-19.md）",
    "how": "注册 Arena 免费账号，进 Direct Mode 选 GPT-6.3 Astra 直接对话",
    "expires": "2026-12-22 02:00（北京时间）",
    "expires_date": "2026-12-22",
@@ -8568,7 +8720,7 @@
    "last_verified": "2026-12-19",
    "risk": "Direct Mode 对话会被收集用于社区评估与公开研究数据集，去标识化后可能公开或共享给模型厂商，敏感内容勿贴",
    "value_score": 4,
-   "status": "有效"
+   "status": "已实测"
   },
   {
    "id": "d566",
@@ -8584,7 +8736,7 @@
    "last_verified": "2026-12-19",
    "risk": "列表页醒目标价对应数据共享通道，写私有代码前须锁零留存；折扣停后价格翻倍；推理常驻开启，简单任务记得调低推理档",
    "value_score": 2,
-   "status": "有效"
+   "status": "已阅"
   },
   {
    "id": "d567",
@@ -8600,7 +8752,7 @@
    "last_verified": "2026-12-19",
    "risk": "权益仅限本人使用，禁售卖转让；审核看仓库实际使用量与维护活跃度",
    "value_score": 3,
-   "status": "有效"
+   "status": "已阅"
   },
   {
    "id": "d568",
@@ -8616,7 +8768,8 @@
    "last_verified": "2026-12-19",
    "risk": "运营方不明、勿传敏感内容；号池类公益站稳定性差、随时跑路；yfyidc 需支付宝实名，实名信息交给不明站点风险自担；幻城免费层部分模型真实度待考证",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过",
+   "note": " 2026-12-19 用户整条跳过。"
   },
   {
    "id": "d569",
@@ -8632,7 +8785,42 @@
    "last_verified": "2026-12-19",
    "risk": "50 credits 未经官方页核实；需海外账号；免费额度小",
    "value_score": 3,
-   "status": "有效"
+   "status": "已跳过",
+   "note": " 2026-12-19 用户跳过。"
+  },
+  {
+   "id": "d570",
+   "title": "linux.do 共享 GPT 生图池 5000 次（Adhyc）",
+   "category": "生图",
+   "summary": "共享生图池总量 5000 次非每人额度，作者自述已被用完、队列常满、出过 502，极不稳定；第三方中转 nel.de5.net，提示词与图片对方后台可能可见。",
+   "how": "帖子免登录可读，共享池抢用；另有自有注册 100+ 次额度入口未实测。",
+   "expires": "",
+   "expires_date": "",
+   "source_name": "linux.do",
+   "source_url": "https://linux.do/t/topic/3390136",
+   "found_date": "2026-12-19",
+   "last_verified": "2026-12-19",
+   "risk": "第三方中转隐私风险；抢不到；用户无 linux.do 账号。",
+   "value_score": 2,
+   "status": "已跳过",
+   "note": "2026-12-19 用户拍板跳过（原话「估计也抢不过算了」）。正经图不走此池。"
+  },
+  {
+   "id": "d571",
+   "title": "AgentPhone 新账号 $5 免费额度（美加号码）",
+   "category": "通讯",
+   "summary": "AgentPhone 已注册（agentphone@xiaoluan.cc），$5.00 免费额度已到账，免绑卡持有余额。实价：美加号码 $3/月、其他 34 国 $5/月，语音 5 美分/分钟，短信 1 美分/条，彩信 2 美分/条，AI 代理语音 $0.13/分钟。已开通美国号码 +14152956808。",
+   "how": "官网注册领 $5；买号前核是否绑卡。注册邮箱 agentphone@xiaoluan.cc。",
+   "expires": "",
+   "expires_date": "",
+   "source_name": "AgentPhone 官网",
+   "source_url": "https://agentphone.ai/",
+   "found_date": "2026-12-19",
+   "last_verified": "2026-12-19",
+   "risk": "虚拟号部分平台不认；不绑卡未核实；$5 仅够首月号码加少量通话短信。",
+   "value_score": 5,
+   "status": "已开通号码",
+   "note": "2026-12-19 开通美国号码 +14152956808（415 区号，Active），扣 $3 月费；测试短信发往 +86 扣 $0.12/条（国际价），余额 $1.88。2027-01-18 续费 $3 余额不足，届时拍板充值或弃号（跟踪项 goal_1e24d0482c9b）。美国本土出站短信需 10DLC 注册（一次性 $25，未做）。入站实测用户定 2026-12-20 再试（从手机发短信到该号验入站），已并入明早 Mac 会话批次。"
   },
   {
    "id": "s1",
@@ -8668,5 +8856,5 @@
   }
  ],
  "note": "分享定制版：已剔除宠物猫咪、英雄联盟手游分类与仅限中国联通用户的条目，新增平台游戏分类；个人称呼与账号信息已中性化；原状态「已领」统一改为「待领」。情报时效性强，以各平台活动页当时显示为准。",
- "updated_at": "2026-12-19"
+ "updated_at": "2026-12-20"
 }
